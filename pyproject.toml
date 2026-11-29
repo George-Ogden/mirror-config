@@ -16,7 +16,6 @@ dev = [
   "mirror-rorrim ; python_full_version >= '3.12'",
   "py-spy",
   { include-group = "lint" },
-  { include-group = "neovim" },
   { include-group = "test" },
   { include-group = "types" },
 ]
