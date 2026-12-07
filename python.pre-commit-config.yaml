@@ -20,6 +20,7 @@ repos:
         args: [-b, m]
       - id: end-of-file-fixer
         stages: [pre-commit]
+        exclude: \.snap$
       - id: mixed-line-ending
         stages: [pre-commit]
       - id: trailing-whitespace
@@ -80,6 +81,7 @@ repos:
     rev: v3.10.2
     hooks:
       - id: prettier
+        exclude: \.snap$
 
   - repo: https://github.com/tombi-toml/tombi-pre-commit/
     rev: v1.11.4
