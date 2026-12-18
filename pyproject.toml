@@ -55,7 +55,7 @@ neovim = [
 docs = [
   "mkdocs<2",
   "mkdocs-material",
-  "mkdocstrings",
+  "mkdocstrings[python]",
   "zensical>=0.1.0",
 ]
 
