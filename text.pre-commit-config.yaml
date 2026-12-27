@@ -84,6 +84,8 @@ repos:
         args:
           - -f
           - -H
+          - --builtin
+          - clear,en-GB_to_en-US,rare
           - --regex
           # Copied from https://github.com/codespell-project/codespell/issues/2730#issuecomment-1657006554.
           - |
